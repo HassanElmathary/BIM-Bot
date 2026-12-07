@@ -1,6 +1,6 @@
 # BIM-Bot — AI-Powered Revit & Navisworks Automation
 
-BIM-Bot connects Autodesk Revit and Navisworks Manage to AI assistants (Claude,
+BIM-Bot connects Autodesk Revit and Navisworks (Manage and Simulate) to AI assistants (Claude,
 ChatGPT, Gemini, Cursor and any MCP client), with built-in AI chat, model
 auditing, clash coordination and Power BI dashboards.
 
@@ -9,7 +9,8 @@ auditing, clash coordination and Power BI dashboards.
 Get the latest installer from the
 [Releases page](https://github.com/HassanElmathary/BIM-Bot/releases/latest).
 
-Supports Revit 2020–2027 and Navisworks Manage 2020–2027 on Windows.
+Supports Revit 2020–2027 and Navisworks Manage and Simulate 2020–2027 on Windows
+(clash tools need Manage; Navisworks Freedom runs no add-ins and is not supported).
 
 ## About this repository
 
