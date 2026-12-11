@@ -1,9 +1,9 @@
 {
-  "version": "4.0.0",
-  "releaseUrl": "https://github.com/HassanElmathary/Aura/releases/tag/v4.0.0",
-  "downloadUrl": "https://github.com/HassanElmathary/Aura/releases/download/v4.0.0/Aura-Setup-4.0.0.exe",
-  "assetFileName": "Aura-Setup-4.0.0.exe",
-  "sha256": "3471629b9c10bc9fbdf939ddf4d15451b491c249f731d5f669265f39936816bc",
-  "changelog": "BIM-Bot is now Aura. Same tools, same access, new name everywhere: Revit, Navisworks, the installer, the Control Panel and every email. Your AI apps show Aura, Aura-Navis and Aura-Unreal instead of BIM-Bot after the update (restart each AI app once). Your access, Beta days, settings and data move over automatically. Close Revit and Navisworks before updating. Aura is in BETA: every user gets 14 days of access. Need more access? Contact Hassan on LinkedIn (linkedin.com/in/hassan-elmathary) or at help@elmthary.space.",
+  "version": "4.0.1",
+  "releaseUrl": "https://github.com/HassanElmathary/Aura/releases/tag/v4.0.1",
+  "downloadUrl": "https://github.com/HassanElmathary/Aura/releases/download/v4.0.1/Aura-Setup-4.0.1.exe",
+  "assetFileName": "Aura-Setup-4.0.1.exe",
+  "sha256": "bb83cdde2808a3e29d080ebb88e668c634b4a982b6ab84d321c4fa44a93daf64",
+  "changelog": "Fixes Claude Desktop after the BIM-Bot upgrade: old BIM-Bot connectors are removed whatever their name, Claude Desktop from the Microsoft Store is now set up too, and silent updates no longer stop on PCs with an old all-users install. Fully quit Claude Desktop (tray icon, Quit) and open it again after updating. BIM-Bot is now Aura: your access, Beta days, settings and data move over automatically. Close Revit and Navisworks before updating. Aura is in BETA: every user gets 14 days of access. Need more access? Contact Hassan on LinkedIn (linkedin.com/in/hassan-elmathary) or at help@elmthary.space.",
   "minVersion": "1.0.0"
 }
